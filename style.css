@@ -1,0 +1,161 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Open Sans", Arial, sans-serif;
+    color: #333;
+    background: #fff;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #fff;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 600;
+    color: #aaa;
+}
+
+.burger {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 28px;
+    height: 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.burger span {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background: #111;
+}
+.section {
+    position: relative;
+    overflow: hidden;     
+    background: #6dabb8;   
+    padding: 120px 20px;
+}
+
+.section::before {
+    content: "";
+    position: absolute;
+    width: 620px;
+    height: 620px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 45% 55% 60% 40% / 50% 40% 60% 50%;
+}
+
+.cards {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    max-width: 900px;
+    margin: 0 auto;           
+}
+
+.card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 32px;
+}
+
+.card__num {
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: #6dabb8;
+    margin-bottom: 16px;
+}
+
+.card__text {
+    color: #777;
+    font-style: italic;
+    line-height: 1.7;
+}
+.footer {
+    background: #333;        
+    color: #fff;             
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.footer__text {
+    font-size: 22px;
+    line-height: 1.5;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.footer__small {
+    font-size: 16px;
+    margin-top: 60px;
+}
+
+.footer a {
+    color: #fff;
+    text-decoration: underline;  /
+}
+
+.footer a:hover {
+    opacity: 0.8;
+}
+@media (max-width: 768px) {
+    .header {
+        padding: 16px 20px;
+    }
+
+    .section {
+        padding: 60px 16px;
+    }
+
+    .section::before {
+        width: 420px;
+        height: 420px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .card {
+        padding: 24px;
+    }
+
+    .card__num {
+        font-size: 40px;
+    }
+}
+    .footer {
+        padding: 40px 16px;
+    }
+
+    .footer__text {
+        font-size: 18px;
+    }
+
+    .footer__small {
+        margin-top: 30px;
+        font-size: 14px;
+    }
